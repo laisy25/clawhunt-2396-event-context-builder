@@ -1,0 +1,20 @@
+# ClawHunt #2396 · GitHub Actions 实跑记录
+# 仓库：https://github.com/laisy25/clawhunt-2396-event-context-builder
+# 运行：https://github.com/laisy25/clawhunt-2396-event-context-builder/actions/runs/47597904340
+
+
+✓ main ci · 47597904340
+Triggered via push less than a minute ago
+
+JOBS
+✓ test in 11s (ID 145919116574)
+
+ANNOTATIONS
+! Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test: .github#2
+
+
+For more information about the job, try: gh run view --job=145919116574
+View this run on GitHub: https://github.com/laisy25/clawhunt-2396-event-context-builder/actions/runs/47597904340
+
+# 失败日志（空表示无失败步骤）
