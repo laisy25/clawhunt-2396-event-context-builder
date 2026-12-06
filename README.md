@@ -123,6 +123,18 @@ CRM 契约里**没有企业名单**：接口只返回行业名与企业数。接
 `fixtures/event_history.json` 里有 6 月旧场次、软删除记录、缺到场数的记录、另一个 org 的记录，
 用来证明统计窗口与过滤条件（见 `test_past_stats_window_excludes_old_deleted_other_org_and_incomplete`）。
 
+三组样例的 `event_id`、输入文件与输出文件一一对应：
+
+| event_id | 输入 | 输出 |
+| --- | --- | --- |
+| `evt_1001` | `fixtures/events/evt-1001-salon.json` | `samples/evt_1001.context.json` |
+| `evt_1002` | `fixtures/events/evt-1002-roadshow.json` | `samples/evt_1002.context.json` |
+| `evt_1003` | `fixtures/events/evt-1003-closed-door.json` | `samples/evt_1003.context.json` |
+
+缺失变量的类型是固定契约：`speakers`、`target_industries`、`past_stats` 在数据齐全时分别是
+对象数组、对象数组、对象；缺失时统一降级为字符串「待确认」（不是 `null`、不是空数组）。
+前端与模板侧用 `missing_fields` 判断类型分支，不要靠 `isinstance` 猜。
+
 ## 生产可行性
 
 - **无状态、可多实例**：组装器不写库、不持有请求级状态，FastAPI 多副本水平扩容即可；
