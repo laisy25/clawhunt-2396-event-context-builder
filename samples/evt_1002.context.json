@@ -1,0 +1,46 @@
+{
+  "event_id": "evt_1002",
+  "org_id": "org_demo_0001",
+  "site_id": "site_hz_01",
+  "event_title": "智能硬件项目路演专场（第 3 期）",
+  "event_type": "路演",
+  "start_at": "2026-04-09 09:30",
+  "end_at": "2026-04-09 12:00",
+  "venue_name": "待确认",
+  "capacity": 120,
+  "signup_mode": "需审核",
+  "fee_text": "观摩票免费",
+  "speakers": "待确认",
+  "target_industries": [
+    {
+      "industry": "智能制造",
+      "company_count": 18
+    },
+    {
+      "industry": "企业服务",
+      "company_count": 12
+    },
+    {
+      "industry": "新能源",
+      "company_count": 9
+    },
+    {
+      "industry": "产业投资",
+      "company_count": 5
+    }
+  ],
+  "past_stats": {
+    "window_months": 6,
+    "event_count": 3,
+    "avg_signups": 64.7,
+    "attendance_rate": 0.732
+  },
+  "past_stats_text": "近 6 个月 路演 3 场：平均报名 64.7 人，到场率 73.2%",
+  "signup_link_placeholder": "{{signup_link}}",
+  "missing_fields": [
+    "venue_name",
+    "speakers"
+  ],
+  "truncated_fields": [],
+  "degraded_sources": []
+}

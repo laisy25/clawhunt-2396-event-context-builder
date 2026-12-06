@@ -1,0 +1,10 @@
+# ClawHunt #2396 · 3 组虚构样例输出校验（python scripts/build_samples.py --check）
+# 时间：2026-12-06 10:21:46
+# 环境：Windows-11-10.0.26300-SP0 / Python 3.14.0
+# 说明：活动模块与 CRM 均为本地接口桩（fixtures/），本机无外网依赖
+
+命令：python scripts/build_samples.py --check
+
+✅ evt_1001.context.json
+✅ evt_1002.context.json
+✅ evt_1003.context.json

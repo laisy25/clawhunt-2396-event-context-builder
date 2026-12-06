@@ -1,0 +1,69 @@
+{
+  "org_demo_0001": {
+    "industries": [
+      {
+        "industry": "智能制造",
+        "company_count": 18
+      },
+      {
+        "industry": "企业服务",
+        "company_count": 12
+      },
+      {
+        "industry": "新能源",
+        "company_count": 9
+      },
+      {
+        "industry": "产业投资",
+        "company_count": 5
+      }
+    ],
+    "companies": [
+      {
+        "company_id": "c_0001",
+        "company_name": "宁波砺石精密制造有限公司",
+        "industry": "智能制造"
+      },
+      {
+        "company_id": "c_0002",
+        "company_name": "杭州澄野数据科技有限公司",
+        "industry": "企业服务"
+      },
+      {
+        "company_id": "c_0003",
+        "company_name": "苏州叠浪新能源有限公司",
+        "industry": "新能源"
+      },
+      {
+        "company_id": "c_0004",
+        "company_name": "上海远岸产业投资有限公司",
+        "industry": "产业投资"
+      },
+      {
+        "company_id": "c_0005",
+        "company_name": "深圳青桁智能装备有限公司",
+        "industry": "智能制造"
+      },
+      {
+        "company_id": "c_0006",
+        "company_name": "合肥未晚材料科技有限公司",
+        "industry": "智能制造"
+      }
+    ]
+  },
+  "org_demo_0002": {
+    "industries": [
+      {
+        "industry": "现代物流",
+        "company_count": 7
+      }
+    ],
+    "companies": [
+      {
+        "company_id": "c_1001",
+        "company_name": "青岛川行物流有限公司",
+        "industry": "现代物流"
+      }
+    ]
+  }
+}

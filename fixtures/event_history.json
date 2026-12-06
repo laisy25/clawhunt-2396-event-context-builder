@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hist_salon_20250601",
+    "org_id": "org_demo_0001",
+    "event_type": "沙龙",
+    "start_at": "2025-06-01T14:00:00+08:00",
+    "signup_count": 200,
+    "attended_count": 190,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_salon_20250920",
+    "org_id": "org_demo_0001",
+    "event_type": "沙龙",
+    "start_at": "2025-09-20T14:00:00+08:00",
+    "signup_count": 48,
+    "attended_count": 41,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_salon_20251108",
+    "org_id": "org_demo_0001",
+    "event_type": "沙龙",
+    "start_at": "2025-11-08T14:00:00+08:00",
+    "signup_count": 52,
+    "attended_count": 44,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_salon_20260110_deleted",
+    "org_id": "org_demo_0001",
+    "event_type": "沙龙",
+    "start_at": "2026-01-10T14:00:00+08:00",
+    "signup_count": 90,
+    "attended_count": 88,
+    "deleted_at": "2026-01-12T10:00:00+08:00"
+  },
+  {
+    "id": "hist_salon_20260110",
+    "org_id": "org_demo_0001",
+    "event_type": "沙龙",
+    "start_at": "2026-01-10T14:00:00+08:00",
+    "signup_count": 44,
+    "attended_count": 36,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_salon_20260207",
+    "org_id": "org_demo_0001",
+    "event_type": "沙龙",
+    "start_at": "2026-02-07T14:00:00+08:00",
+    "signup_count": 39,
+    "attended_count": 33,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_salon_20260215_incomplete",
+    "org_id": "org_demo_0001",
+    "event_type": "沙龙",
+    "start_at": "2026-02-15T14:00:00+08:00",
+    "signup_count": 30,
+    "attended_count": null,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_roadshow_20251016",
+    "org_id": "org_demo_0001",
+    "event_type": "路演",
+    "start_at": "2025-10-16T09:30:00+08:00",
+    "signup_count": 70,
+    "attended_count": 52,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_roadshow_20251205",
+    "org_id": "org_demo_0001",
+    "event_type": "路演",
+    "start_at": "2025-12-05T09:30:00+08:00",
+    "signup_count": 66,
+    "attended_count": 49,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_roadshow_20260226",
+    "org_id": "org_demo_0001",
+    "event_type": "路演",
+    "start_at": "2026-02-26T09:30:00+08:00",
+    "signup_count": 58,
+    "attended_count": 41,
+    "deleted_at": null
+  },
+  {
+    "id": "hist_salon_other_org",
+    "org_id": "org_demo_0002",
+    "event_type": "沙龙",
+    "start_at": "2026-02-01T14:00:00+08:00",
+    "signup_count": 500,
+    "attended_count": 480,
+    "deleted_at": null
+  }
+]

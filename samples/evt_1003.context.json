@@ -1,0 +1,48 @@
+{
+  "event_id": "evt_1003",
+  "org_id": "org_demo_0001",
+  "site_id": "site_hz_01",
+  "event_title": "产业资源对接闭门会（智能制造专场）",
+  "event_type": "资源对接会",
+  "start_at": "2026-05-21 13:30",
+  "end_at": "2026-05-21 16:00",
+  "venue_name": "会员空间 · 隐山会议室",
+  "capacity": "待确认",
+  "signup_mode": "需审核",
+  "fee_text": "待确认",
+  "speakers": [
+    {
+      "name": "贺兰",
+      "title": "供应链总监",
+      "org": "砺石制造（虚构）"
+    }
+  ],
+  "target_industries": [
+    {
+      "industry": "智能制造",
+      "company_count": 18
+    },
+    {
+      "industry": "企业服务",
+      "company_count": 12
+    },
+    {
+      "industry": "新能源",
+      "company_count": 9
+    },
+    {
+      "industry": "产业投资",
+      "company_count": 5
+    }
+  ],
+  "past_stats": "待确认",
+  "past_stats_text": "待确认",
+  "signup_link_placeholder": "{{signup_link}}",
+  "missing_fields": [
+    "capacity",
+    "fee_text",
+    "past_stats"
+  ],
+  "truncated_fields": [],
+  "degraded_sources": []
+}

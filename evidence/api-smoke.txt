@@ -1,0 +1,45 @@
+# ClawHunt #2396 · 真实 uvicorn 冒烟（回环地址，trust_env=False）
+# 时间：2026-12-06 10:21:49
+# 环境：Windows-11-10.0.26300-SP0 / Python 3.14.0
+# 说明：活动模块与 CRM 均为本地接口桩（fixtures/），本机无外网依赖
+
+uvicorn app.main:app --host 127.0.0.1 --port 62874
+GET /healthz -> 200 {"status":"ok"}
+GET /api/v1/events/evt_1001/context -> 200
+{
+  "event_title": "2026 春季会员沙龙：AI 落地与产业协同",
+  "venue_name": "云栖会客厅 · A 厅",
+  "speakers": "3 位",
+  "fee_text": "标准票 ¥199/人 · 会员票免费",
+  "missing_fields": [],
+  "degraded_sources": []
+}
+GET /api/v1/events/evt_1002/context -> 200
+{
+  "event_title": "智能硬件项目路演专场（第 3 期）",
+  "venue_name": "待确认",
+  "speakers": "待确认",
+  "fee_text": "观摩票免费",
+  "missing_fields": [
+    "venue_name",
+    "speakers"
+  ],
+  "degraded_sources": []
+}
+GET /api/v1/events/evt_1003/context -> 200
+{
+  "event_title": "产业资源对接闭门会（智能制造专场）",
+  "venue_name": "会员空间 · 隐山会议室",
+  "speakers": "1 位",
+  "fee_text": "待确认",
+  "missing_fields": [
+    "capacity",
+    "fee_text",
+    "past_stats"
+  ],
+  "degraded_sources": []
+}
+GET /api/v1/events/evt_missing/context -> 404
+  {"detail": {"error_code": "EVENT_NOT_FOUND", "message": "活动不存在或已删除"}}
+
+端口 62874 已释放：True

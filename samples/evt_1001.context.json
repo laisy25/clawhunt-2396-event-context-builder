@@ -1,0 +1,59 @@
+{
+  "event_id": "evt_1001",
+  "org_id": "org_demo_0001",
+  "site_id": "site_hz_01",
+  "event_title": "2026 春季会员沙龙：AI 落地与产业协同",
+  "event_type": "沙龙",
+  "start_at": "2026-03-14 14:00",
+  "end_at": "2026-03-14 17:30",
+  "venue_name": "云栖会客厅 · A 厅",
+  "capacity": 80,
+  "signup_mode": "会员专享",
+  "fee_text": "标准票 ¥199/人 · 会员票免费",
+  "speakers": [
+    {
+      "name": "林砚舟",
+      "title": "首席架构师",
+      "org": "青桁科技（虚构）"
+    },
+    {
+      "name": "苏未晚",
+      "title": "产业研究负责人",
+      "org": "澄野研究院（虚构）"
+    },
+    {
+      "name": "周叙白",
+      "title": "合伙人",
+      "org": "远岸资本（虚构）"
+    }
+  ],
+  "target_industries": [
+    {
+      "industry": "智能制造",
+      "company_count": 18
+    },
+    {
+      "industry": "企业服务",
+      "company_count": 12
+    },
+    {
+      "industry": "新能源",
+      "company_count": 9
+    },
+    {
+      "industry": "产业投资",
+      "company_count": 5
+    }
+  ],
+  "past_stats": {
+    "window_months": 6,
+    "event_count": 4,
+    "avg_signups": 45.8,
+    "attendance_rate": 0.842
+  },
+  "past_stats_text": "近 6 个月 沙龙 4 场：平均报名 45.8 人，到场率 84.2%",
+  "signup_link_placeholder": "{{signup_link}}",
+  "missing_fields": [],
+  "truncated_fields": [],
+  "degraded_sources": []
+}
